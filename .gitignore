@@ -1,0 +1,8 @@
+pic/build
+pic/dist
+pic/debug
+pic/nbproject/private
+pic/nbproject/Makefile-*
+pic/nbproject/Package-default.bash
+
+rasp_pico/build
